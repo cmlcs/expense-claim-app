@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Verification_Email_Sender__c</fullName>
+    <description
+  >Email address of the verified Organization-Wide Email Address used to send guest verification codes.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <label>Verification Email Sender</label>
+    <length>254</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
